@@ -93,6 +93,7 @@ plugin.
 | XResources | [`extras/xresources/`](extras/xresources/) |
 | OpenCode | [`extras/opencode/`](extras/opencode/) |
 | Glance | [`extras/glance/`](extras/glance/) |
+| Ovis | [`extras/ovis/`](extras/ovis/) |
 | Base16 | [`base16/`](base16/) |
 | Palette TOML | [`palette/`](palette/) |
 
