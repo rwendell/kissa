@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "rwendell.kissa.dark",
+        "Name": "Kissa Macchiato Auto",
+        "Description": "Kissa Macchiato dark theme",
+        "License": "MIT"
+    },
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "default"
+}

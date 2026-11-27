@@ -55,6 +55,24 @@ palette mapping. For automatic light/dark switching, use the
 [Theme Switcher](https://github.com/rwendell/glance-plugins/tree/main/plugins/theme-switcher)
 plugin.
 
+### KDE Plasma
+
+Copy the color schemes and global themes into your user data directories:
+
+```sh
+mkdir -p ~/.local/share/color-schemes ~/.local/share/plasma/look-and-feel
+cp extras/plasma/color-schemes/*.colors ~/.local/share/color-schemes/
+cp -r extras/plasma/look-and-feel/rwendell.kissa.* ~/.local/share/plasma/look-and-feel/
+```
+
+Pick **Kissa Macchiato** or **Kissa Latte** under *System Settings → Colors*.
+The **Kissa Macchiato Auto** and **Kissa Latte Auto** global themes are for
+Plasma's automatic dark/light switching. They expect the Papirus icon theme and
+Bibata cursors.
+
+Keep the `.colors` filenames unchanged: Plasma uses the filename as the scheme
+ID, and the global themes reference `KissaMacchiato` and `KissaLatte` by ID.
+
 ## Palette
 
 | Color | Macchiato | Latte | Usage |
@@ -92,6 +110,7 @@ plugin.
 | iTerm2 | [`extras/iterm2/`](extras/iterm2/) |
 | XResources | [`extras/xresources/`](extras/xresources/) |
 | OpenCode | [`extras/opencode/`](extras/opencode/) |
+| KDE Plasma | [`extras/plasma/`](extras/plasma/) |
 | Glance | [`extras/glance/`](extras/glance/) |
 | Ovis | [`extras/ovis/`](extras/ovis/) |
 | Base16 | [`base16/`](base16/) |
