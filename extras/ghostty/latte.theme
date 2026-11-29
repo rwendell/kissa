@@ -1,21 +1,21 @@
 # Latte - light theme for Ghostty
 # Place in ~/.config/ghostty/themes/latte
 
-palette = 0=#1F1C16
+palette = 0=#F5F4F0
 palette = 1=#9E3E3E
 palette = 2=#387050
 palette = 3=#7D6820
 palette = 4=#3468A8
 palette = 5=#6438A0
 palette = 6=#287070
-palette = 7=#746C62
-palette = 8=#6E6459
-palette = 9=#8A3030
-palette = 10=#2E5E42
-palette = 11=#6A5715
-palette = 12=#29578E
-palette = 13=#552F8A
-palette = 14=#1F5E5E
+palette = 7=#1F1C16
+palette = 8=#91887D
+palette = 9=#9E3E3E
+palette = 10=#387050
+palette = 11=#7D6820
+palette = 12=#3468A8
+palette = 13=#6438A0
+palette = 14=#287070
 palette = 15=#1F1C16
 palette = 16=#8F5D22
 palette = 17=#943A68

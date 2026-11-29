@@ -118,8 +118,8 @@ def verify_palette(palette_path: str):
                 continue
             ratio = contrast_ratio(hex_val, bg)
             level = wcag_level(ratio)
-            # ANSI black is the background on a dark terminal; it isn't text.
-            if key == "black" and variant == "dark":
+            # ANSI black is the terminal background; it isn't text.
+            if key == "black":
                 print(f"  {key:<20} {hex_val:<10} {ratio:>8.2f}:1 {'—':<8} (background)")
                 continue
             # ANSI 8 is the dim/comment role; use the relaxed 3:1 target.
